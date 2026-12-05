@@ -116,7 +116,9 @@
 
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var key = el.getAttribute("data-i18n");
-      if (dict[key] !== undefined) el.textContent = dict[key];
+      if (el.dataset.orig === undefined) el.dataset.orig = el.textContent;
+      if (lang === "en") el.textContent = el.dataset.orig;
+      else if (dict[key] !== undefined) el.textContent = dict[key];
     });
 
     document.querySelectorAll(".lang-btn").forEach(function (btn) {
@@ -190,6 +192,8 @@
 
       if (!ok) return;
 
+      var msg = "Booking request\nVehicle: " + plateValue + "\nPhone: " + phoneValue;
+      window.open("https://wa.me/60143244214?text=" + encodeURIComponent(msg), "_blank", "noopener");
       status.textContent = dict.okMsg;
       form.reset();
     });
