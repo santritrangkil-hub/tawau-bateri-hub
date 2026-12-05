@@ -37,6 +37,7 @@
         <a href="#services" data-i18n="navServices">Services</a>
         <a href="#batteries" data-i18n="navBatteries">Batteries</a>
         <a href="#how" data-i18n="navHow">How It Works</a>
+        <a href="#learn">Learn</a>
         <a href="#locations" data-i18n="navLocations">Locations</a>
         <a href="#faq" data-i18n="navFaq">FAQ</a>
       </nav>
@@ -288,6 +289,72 @@
             <blockquote data-i18n="rev3">&ldquo;Sample review. Replace with a real customer quote.&rdquo;</blockquote>
             <figcaption><strong>Customer name</strong><br><span class="muted">Semporna</span></figcaption>
           </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEARNING CENTRE -->
+    <section class="section section-alt" id="learn" aria-labelledby="learn-title">
+      <div class="container">
+        <p class="kicker">Battery Learning Centre</p>
+        <h2 id="learn-title" class="center">Learn, check, then decide</h2>
+        <p class="center muted">Simple guides for drivers in Tawau's hot climate.</p>
+
+        <div class="learn-grid">
+          <article class="card reveal">
+            <h3>7 warning signs</h3>
+            <ul class="checklist">
+              <li>Slow engine crank</li>
+              <li>Dim headlights or interior lights</li>
+              <li>Flickering dashboard lights</li>
+              <li>Weak air-conditioning</li>
+              <li>Radio or screens resetting</li>
+              <li>Battery warning light on the dashboard</li>
+              <li>Bulging, cracked case or leaks</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Check the voltage</h3>
+            <p class="muted">Engine off, car rested. Slide to see the status.</p>
+            <label for="volt">Voltage: <strong id="volt-val">12.4 V</strong></label>
+            <input type="range" id="volt" min="11.8" max="12.9" step="0.1" value="12.4" class="range">
+            <p id="volt-status" class="status-pill" role="status">Normal</p>
+            <p class="help">12.6 V or more: healthy. 12.4 to 12.5 V: normal. 12.2 to 12.3 V: weak.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Heat tips</h3>
+            <ul class="checklist">
+              <li>Park in shade when you can</li>
+              <li>Drive 20 minutes or more regularly</li>
+              <li>Look for white corrosion on the terminals</li>
+              <li>Check the manufacturing date on the battery</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="quiz reveal" id="quiz">
+          <h3>Quick battery check</h3>
+          <p class="help">Tick what you have noticed. This is a guide, not a diagnosis.</p>
+          <fieldset class="quiz-options">
+            <legend class="sr-only">Symptoms you have noticed</legend>
+            <label><input type="checkbox" name="sym" value="1"> Slow engine crank</label>
+            <label><input type="checkbox" name="sym" value="2"> Dim or flickering lights</label>
+            <label><input type="checkbox" name="sym" value="3"> Battery warning light</label>
+            <label><input type="checkbox" name="sym" value="4"> Battery is over 2 years old</label>
+            <label><input type="checkbox" name="sym" value="5"> Corrosion or swelling on the battery</label>
+          </fieldset>
+          <button type="button" class="btn btn-primary btn-small" id="quiz-btn">See result</button>
+          <p id="quiz-result" class="status" role="status"></p>
+        </div>
+
+        <div class="video-box reveal">
+          <div class="video-thumb" aria-hidden="true"><span class="play">&#9654;</span></div>
+          <div>
+            <h3>Video: how to check your battery at home</h3>
+            <p class="muted">Video coming soon. Your video link goes here.</p>
+          </div>
         </div>
       </div>
     </section>

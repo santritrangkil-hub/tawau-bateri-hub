@@ -209,3 +209,55 @@
     init();
   }
 })();
+
+// Learning centre: voltage check, symptom quiz, scroll reveal
+(function () {
+  "use strict";
+  document.documentElement.classList.add("js");
+
+  var volt = document.getElementById("volt");
+  var voltVal = document.getElementById("volt-val");
+  var voltStatus = document.getElementById("volt-status");
+  if (volt) {
+    var updateVolt = function () {
+      var v = parseFloat(volt.value);
+      voltVal.textContent = v.toFixed(1) + " V";
+      var label, cls;
+      if (v >= 12.6) { label = "Healthy"; cls = "good"; }
+      else if (v >= 12.4) { label = "Normal"; cls = "good"; }
+      else if (v >= 12.2) { label = "Weak: get it tested soon"; cls = "ok"; }
+      else { label = "Very weak: call us now"; cls = "bad"; }
+      voltStatus.textContent = label;
+      voltStatus.className = "status-pill " + cls;
+    };
+    volt.addEventListener("input", updateVolt);
+    updateVolt();
+  }
+
+  var quizBtn = document.getElementById("quiz-btn");
+  var quizResult = document.getElementById("quiz-result");
+  if (quizBtn) {
+    quizBtn.addEventListener("click", function () {
+      var ticked = document.querySelectorAll('input[name="sym"]:checked').length;
+      if (ticked === 0) {
+        quizResult.textContent = "No signs ticked. Still check your battery every 6 months.";
+      } else if (ticked <= 2) {
+        quizResult.textContent = "Some signs. Get the battery tested soon.";
+      } else {
+        quizResult.textContent = "Several signs. Please get it tested now, or WhatsApp us.";
+      }
+    });
+  }
+
+  var items = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add("in"); });
+  }
+})();
