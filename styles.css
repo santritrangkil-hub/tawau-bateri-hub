@@ -342,3 +342,8 @@ details p { margin: 10px 0 0; color: var(--muted); }
 .site-footer a { color: #D9DDE2; text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
 @media (max-width: 1023px) { .footer-5 { grid-template-columns: 1fr 1fr; } }
+
+/* Photos from the supplied picture */
+.hero-photo { width: 100%; height: auto; border-radius: 16px; box-shadow: var(--shadow-lift); }
+.prod-img img { width: 100%; max-width: 150px; height: auto; }
+.banner-img img { width: 100%; max-width: 150px; height: auto; display: block; margin: 0 auto; }

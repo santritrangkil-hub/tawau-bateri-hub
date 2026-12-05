@@ -115,58 +115,7 @@
           <p id="order-status" class="status" role="status"></p>
         </div>
 
-        <div class="hero-art" aria-hidden="true">
-          <svg viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="carG" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#4A6F8A"/>
-                <stop offset="1" stop-color="#002366"/>
-              </linearGradient>
-              <linearGradient id="truckG" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#FFFFFF"/>
-                <stop offset="1" stop-color="#C9D1D9"/>
-              </linearGradient>
-              <radialGradient id="groundG" cx="0.5" cy="0.5" r="0.5">
-                <stop offset="0" stop-color="#001A4D" stop-opacity="0.35"/>
-                <stop offset="1" stop-color="#001A4D" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-            <ellipse cx="280" cy="330" rx="250" ry="26" fill="url(#groundG)"/>
-
-            <!-- tow truck -->
-            <g>
-              <rect x="300" y="110" width="200" height="120" rx="14" fill="url(#truckG)" stroke="#AEB8C2" stroke-width="2"/>
-              <rect x="300" y="200" width="200" height="14" fill="#002366"/>
-              <rect x="150" y="150" width="150" height="80" rx="8" fill="#4A6F8A" opacity="0.2"/>
-              <path d="M360 118 L360 60 L400 60 L430 118 Z" fill="#E4E8EC" stroke="#AEB8C2" stroke-width="2"/>
-              <rect x="350" y="84" width="20" height="10" rx="3" fill="#FFB020"/>
-              <circle cx="330" cy="236" r="22" fill="#2B2E33"/>
-              <circle cx="330" cy="236" r="9" fill="#C0C6CC"/>
-              <circle cx="450" cy="236" r="22" fill="#2B2E33"/>
-              <circle cx="450" cy="236" r="9" fill="#C0C6CC"/>
-              <rect x="318" y="150" width="40" height="28" rx="5" fill="#001A4D"/>
-              <text x="400" y="170" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="22" fill="#002366">TB</text>
-            </g>
-
-            <!-- car -->
-            <g>
-              <path d="M30 230 Q40 170 120 165 L190 150 Q230 120 290 120 L330 140 Q370 150 380 200 L380 245 Q380 258 366 258 L44 258 Q30 258 30 244 Z" fill="url(#carG)" stroke="#001A4D" stroke-width="2"/>
-              <path d="M200 150 Q230 132 280 132 L318 146 Q330 152 290 162 L200 168 Z" fill="#C0C6CC" opacity="0.9"/>
-              <circle cx="110" cy="258" r="28" fill="#2B2E33"/>
-              <circle cx="110" cy="258" r="12" fill="#C0C6CC"/>
-              <circle cx="310" cy="258" r="28" fill="#2B2E33"/>
-              <circle cx="310" cy="258" r="12" fill="#C0C6CC"/>
-            </g>
-
-            <!-- battery -->
-            <g>
-              <rect x="200" y="260" width="110" height="60" rx="10" fill="#2B2E33" stroke="#1B1D21" stroke-width="2"/>
-              <rect x="200" y="252" width="110" height="10" rx="4" fill="#4A6F8A"/>
-              <circle cx="222" cy="249" r="4" fill="#C0C6CC"/>
-              <circle cx="288" cy="249" r="4" fill="#C0C6CC"/>
-              <path d="M258 272 L244 290 L256 290 L248 306 L268 284 L256 284 Z" fill="#E4E8EC"/>
-            </g>
-          </svg>
+        <div class="hero-art"><img class="hero-photo" src="assets/hero-car.png" alt="Tow truck and mechanic replacing a car battery beside a blue car" width="360" height="255">
         </div>
       </div>
     </section>
@@ -225,7 +174,7 @@
           <p data-i18n="bannerText">Get back on the road quickly with quality batteries and expert installation.</p>
           <a class="btn btn-primary" href="#batteries" data-i18n="bannerCta">Find Your Battery &rarr;</a>
         </div>
-        <div><div class="banner-img"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#b-agm"/></svg></div><ul class="check-list">
+        <div><div class="banner-img"><img src="assets/banner-battery.png" alt="Car battery" width="140" height="170"></div><ul class="check-list">
           <li data-i18n="check1">Quality batteries</li>
           <li data-i18n="check2">Professional installation</li>
           <li data-i18n="check3">On-site service</li>
@@ -264,19 +213,19 @@
         <p class="kicker" data-i18n="batKicker">Our Batteries</p>
         <h2 id="batteries-title" class="center" data-i18n="batTitle">Power That Keeps You Moving</h2>
         <div class="card-grid">
-          <article class="card product"><div class="prod-img"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#b-std"/></svg></div>
+          <article class="card product"><div class="prod-img"><img src="assets/battery-standard.png" alt="Standard car battery" width="120" height="80"></div>
             <h3 data-i18n="bat1Title">Standard Battery</h3>
             <p class="muted" data-i18n="bat1Text">Reliable performance for everyday driving.</p>
             <p class="price">RM 150 &ndash; RM 350</p>
             <a class="btn btn-outline btn-small" href="#order" data-i18n="viewDetails">View Details &rarr;</a>
           </article>
-          <article class="card product"><div class="prod-img"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#b-efb"/></svg></div>
+          <article class="card product"><div class="prod-img"><img src="assets/battery-premium.png" alt="Premium car battery" width="120" height="80"></div>
             <h3 data-i18n="bat2Title">Premium Battery</h3>
             <p class="muted" data-i18n="bat2Text">Longer life and greater power for modern vehicles.</p>
             <p class="price">RM 300 &ndash; RM 450</p>
             <a class="btn btn-outline btn-small" href="#order" data-i18n="viewDetails">View Details &rarr;</a>
           </article>
-          <article class="card product"><div class="prod-img"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#b-agm"/></svg></div>
+          <article class="card product"><div class="prod-img"><img src="assets/battery-agm.png" alt="AGM car battery" width="120" height="80"></div>
             <h3 data-i18n="bat3Title">AGM Battery</h3>
             <p class="muted" data-i18n="bat3Text">Advanced technology for start-stop vehicles.</p>
             <p class="price">RM 400 &ndash; RM 650</p>
