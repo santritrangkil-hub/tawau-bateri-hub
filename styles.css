@@ -318,3 +318,15 @@ details p { margin: 10px 0 0; color: var(--muted); }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .play { animation: none; }
 }
+
+/* ---------- Illustrations ---------- */
+.iso-tile svg { width: 44px; height: 44px; display: block; }
+.prod-img {
+  display: flex; justify-content: center; align-items: center;
+  background: var(--mist); border-radius: 12px; padding: 12px; margin-bottom: 14px;
+}
+.prod-img svg { width: 100%; max-width: 180px; height: auto; }
+.card-img { display: flex; justify-content: center; margin-bottom: 12px; }
+.card-img svg { width: 100%; max-width: 120px; height: auto; }
+.banner-img { margin-bottom: 16px; }
+.banner-img svg { width: 100%; max-width: 240px; height: auto; display: block; margin: 0 auto; }
