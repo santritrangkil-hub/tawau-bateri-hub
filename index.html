@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tawau Bateri Hub - battery replacement and roadside assistance in Tawau, Sabah.">
+  <title>Tawau Bateri Hub - A Life of Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>&#9889; <span data-i18n="topbar">24/7 Roadside Assistance Across Tawau</span></span>
+      <a href="tel:+60000000000">&#9742; +60 XX-XXX XXXX</a>
+    </div>
+  </div>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Tawau Bateri Hub home">
+        <span class="logo-mark" aria-hidden="true">TB</span>
+        <span class="logo-text">
+          <strong>Tawau Bateri Hub</strong>
+          <small data-i18n="tagline">A Life of Journey</small>
+        </span>
+      </a>
+
+      <nav aria-label="Main" class="main-nav">
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#batteries" data-i18n="navBatteries">Batteries</a>
+        <a href="#how" data-i18n="navHow">How It Works</a>
+        <a href="#locations" data-i18n="navLocations">Locations</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ms" aria-pressed="false">BM</button>
+        </div>
+        <a class="btn btn-primary btn-small" href="#order" data-i18n="navCta">Get Assistance</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1><span data-i18n="heroH1a">Roadside Help,</span><br><span class="accent" data-i18n="heroH1b">Right When You</span><br><span class="accent" data-i18n="heroH1c">Need It.</span></h1>
+          <p class="lead" data-i18n="heroLead">Battery replacement and roadside assistance across Tawau. Fast, reliable and professional.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#order" data-i18n="heroCta">Book Assistance &rarr;</a>
+            <a class="btn btn-ghost" href="#services" data-i18n="heroCta2">Explore Services &rarr;</a>
+          </div>
+          <form class="quick-search" id="order" novalidate>
+            <label for="plate" class="sr-only" data-i18n="plateLabel">Vehicle Registration Number</label>
+            <input id="plate" name="plate" type="text" placeholder="Vehicle Registration No. (e.g. SAB1234)" autocomplete="off" required aria-describedby="plate-error">
+            <button type="submit" class="btn btn-primary" data-i18n="orderBtn">Check &amp; Book</button>
+          </form>
+          <p id="plate-error" class="error" role="alert" hidden></p>
+          <label for="phone" class="sr-only" data-i18n="phoneLabel">Phone Number</label>
+          <input id="phone" name="phone" type="tel" class="phone-field" placeholder="Phone number (01X-XXXXXXX)" autocomplete="tel" required>
+          <p id="order-status" class="status" role="status"></p>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="carG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#4A6F8A"/>
+                <stop offset="1" stop-color="#002366"/>
+              </linearGradient>
+              <linearGradient id="truckG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#FFFFFF"/>
+                <stop offset="1" stop-color="#C9D1D9"/>
+              </linearGradient>
+              <radialGradient id="groundG" cx="0.5" cy="0.5" r="0.5">
+                <stop offset="0" stop-color="#001A4D" stop-opacity="0.35"/>
+                <stop offset="1" stop-color="#001A4D" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <ellipse cx="280" cy="330" rx="250" ry="26" fill="url(#groundG)"/>
+
+            <!-- tow truck -->
+            <g>
+              <rect x="300" y="110" width="200" height="120" rx="14" fill="url(#truckG)" stroke="#AEB8C2" stroke-width="2"/>
+              <rect x="300" y="200" width="200" height="14" fill="#002366"/>
+              <rect x="150" y="150" width="150" height="80" rx="8" fill="#4A6F8A" opacity="0.2"/>
+              <path d="M360 118 L360 60 L400 60 L430 118 Z" fill="#E4E8EC" stroke="#AEB8C2" stroke-width="2"/>
+              <rect x="350" y="84" width="20" height="10" rx="3" fill="#FFB020"/>
+              <circle cx="330" cy="236" r="22" fill="#2B2E33"/>
+              <circle cx="330" cy="236" r="9" fill="#C0C6CC"/>
+              <circle cx="450" cy="236" r="22" fill="#2B2E33"/>
+              <circle cx="450" cy="236" r="9" fill="#C0C6CC"/>
+              <rect x="318" y="150" width="40" height="28" rx="5" fill="#001A4D"/>
+              <text x="400" y="170" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="22" fill="#002366">TB</text>
+            </g>
+
+            <!-- car -->
+            <g>
+              <path d="M30 230 Q40 170 120 165 L190 150 Q230 120 290 120 L330 140 Q370 150 380 200 L380 245 Q380 258 366 258 L44 258 Q30 258 30 244 Z" fill="url(#carG)" stroke="#001A4D" stroke-width="2"/>
+              <path d="M200 150 Q230 132 280 132 L318 146 Q330 152 290 162 L200 168 Z" fill="#C0C6CC" opacity="0.9"/>
+              <circle cx="110" cy="258" r="28" fill="#2B2E33"/>
+              <circle cx="110" cy="258" r="12" fill="#C0C6CC"/>
+              <circle cx="310" cy="258" r="28" fill="#2B2E33"/>
+              <circle cx="310" cy="258" r="12" fill="#C0C6CC"/>
+            </g>
+
+            <!-- battery -->
+            <g>
+              <rect x="200" y="260" width="110" height="60" rx="10" fill="#2B2E33" stroke="#1B1D21" stroke-width="2"/>
+              <rect x="200" y="252" width="110" height="10" rx="4" fill="#4A6F8A"/>
+              <circle cx="222" cy="249" r="4" fill="#C0C6CC"/>
+              <circle cx="288" cy="249" r="4" fill="#C0C6CC"/>
+              <path d="M258 272 L244 290 L256 290 L248 306 L268 284 L256 284 Z" fill="#E4E8EC"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE STRIP -->
+    <section class="container">
+      <ul class="feature-strip">
+        <li><span class="fs-icon">&#9743;</span><span><strong data-i18n="fs1a">24/7</strong><br><span data-i18n="fs1b">Support</span></span></li>
+        <li><span class="fs-icon">&#9881;</span><span><strong data-i18n="fs2a">Professional</strong><br><span data-i18n="fs2b">Technicians</span></span></li>
+        <li><span class="fs-icon">&#10003;</span><span><strong data-i18n="fs3a">Transparent</strong><br><span data-i18n="fs3b">Pricing</span></span></li>
+        <li><span class="fs-icon">&#9906;</span><span><strong data-i18n="fs4a">Local</strong><br><span data-i18n="fs4b">Network</span></span></li>
+      </ul>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <p class="kicker" data-i18n="servicesKicker">Our Services</p>
+        <h2 id="services-title" class="center" data-i18n="servicesTitle">Comprehensive Automotive Assistance</h2>
+        <p class="center muted" data-i18n="servicesSub">From battery issues to more, we have you covered.</p>
+        <div class="card-grid">
+          <article class="card service">
+            <span class="iso-tile" aria-hidden="true">01</span>
+            <div><h3 data-i18n="svc1Title">Battery Replacement</h3></div>
+          </article>
+          <article class="card service">
+            <span class="iso-tile" aria-hidden="true">02</span>
+            <div><h3 data-i18n="svc2Title">Jump Start</h3></div>
+          </article>
+          <article class="card service">
+            <span class="iso-tile" aria-hidden="true">03</span>
+            <div><h3 data-i18n="svc3Title">Towing Assistance</h3></div>
+          </article>
+          <article class="card service">
+            <span class="iso-tile" aria-hidden="true">04</span>
+            <div><h3 data-i18n="svc4Title">Flat Tyre Support</h3></div>
+          </article>
+          <article class="card service">
+            <span class="iso-tile" aria-hidden="true">05</span>
+            <div><h3 data-i18n="svc6Title">Emergency Fuel</h3></div>
+          </article>
+          <article class="card service">
+            <span class="iso-tile" aria-hidden="true">06</span>
+            <div><h3 data-i18n="svc5Title">Locksmith Service</h3></div>
+          </article>
+        </div>
+        <p class="note" data-i18n="priceNote">Prices are confirmed by phone before any work starts.</p>
+      </div>
+    </section>
+
+    <!-- BATTERY FEATURE BANNER -->
+    <section class="container">
+      <div class="banner">
+        <div class="banner-text">
+          <h2 data-i18n="bannerTitle">Fast, Reliable Battery Replacement</h2>
+          <p data-i18n="bannerText">Get back on the road quickly with quality batteries and expert installation.</p>
+          <a class="btn btn-primary" href="#batteries" data-i18n="bannerCta">Find Your Battery &rarr;</a>
+        </div>
+        <ul class="check-list">
+          <li data-i18n="check1">Quality batteries</li>
+          <li data-i18n="check2">Professional installation</li>
+          <li data-i18n="check3">On-site service</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <p class="kicker" data-i18n="howKicker">How It Works</p>
+        <h2 id="how-title" class="center" data-i18n="howTitle">Getting Help is Easy</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">1</span>
+            <h3 data-i18n="step1Title">Enter Vehicle Details</h3>
+            <p data-i18n="step1Text">Tell us your vehicle registration number and the issue.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">2</span>
+            <h3 data-i18n="step2Title">Choose Your Service</h3>
+            <p data-i18n="step2Text">Select the service you need.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">3</span>
+            <h3 data-i18n="step3Title">Get Help at Your Location</h3>
+            <p data-i18n="step3Text">Our team will contact you to confirm arrival.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- BATTERIES -->
+    <section class="section section-alt" id="batteries" aria-labelledby="batteries-title">
+      <div class="container">
+        <p class="kicker" data-i18n="batKicker">Our Batteries</p>
+        <h2 id="batteries-title" class="center" data-i18n="batTitle">Power That Keeps You Moving</h2>
+        <div class="card-grid">
+          <article class="card product">
+            <h3 data-i18n="bat1Title">Standard Battery</h3>
+            <p class="muted" data-i18n="bat1Text">Reliable performance for everyday driving.</p>
+            <p class="price"><span data-i18n="priceFrom">From</span> RM <span class="tbc">[price]</span></p>
+            <a class="btn btn-outline btn-small" href="#order" data-i18n="viewDetails">View Details &rarr;</a>
+          </article>
+          <article class="card product">
+            <h3 data-i18n="bat2Title">Premium Battery</h3>
+            <p class="muted" data-i18n="bat2Text">Longer life and greater power for modern vehicles.</p>
+            <p class="price"><span data-i18n="priceFrom">From</span> RM <span class="tbc">[price]</span></p>
+            <a class="btn btn-outline btn-small" href="#order" data-i18n="viewDetails">View Details &rarr;</a>
+          </article>
+          <article class="card product">
+            <h3 data-i18n="bat3Title">AGM Battery</h3>
+            <p class="muted" data-i18n="bat3Text">Advanced technology for start-stop vehicles.</p>
+            <p class="price"><span data-i18n="priceFrom">From</span> RM <span class="tbc">[price]</span></p>
+            <a class="btn btn-outline btn-small" href="#order" data-i18n="viewDetails">View Details &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATIONS -->
+    <section class="section" id="locations" aria-labelledby="loc-title">
+      <div class="container locate">
+        <div>
+          <p class="kicker" data-i18n="locKicker">Find Us</p>
+          <h2 id="loc-title" data-i18n="locTitle">Locate Our Service Near You</h2>
+          <form class="loc-search" novalidate>
+            <label for="loc" class="sr-only" data-i18n="locLabel">City or postcode</label>
+            <input id="loc" type="text" placeholder="Enter city or postcode" autocomplete="off">
+            <button type="button" class="btn btn-primary btn-small" data-i18n="locBtn">Search</button>
+          </form>
+          <div class="chips">
+            <span class="chip">Tawau</span>
+            <span class="chip">Lahad Datu</span>
+            <span class="chip">Semporna</span>
+            <span class="chip">Kunak</span>
+          </div>
+        </div>
+        <div class="map-placeholder" role="img" aria-label="Map placeholder. Branch locations to be added.">
+          <span class="map-note" data-i18n="mapNote">Map placeholder: branch locations to be added</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS (sample) -->
+    <section class="section section-alt" aria-labelledby="rev-title">
+      <div class="container">
+        <p class="kicker" data-i18n="revKicker">What Our Customers Say</p>
+        <h2 id="rev-title" class="center" data-i18n="revTitle">Trusted by Local Drivers</h2>
+        <div class="card-grid">
+          <figure class="card review">
+            <blockquote data-i18n="rev1">&ldquo;Sample review. Replace with a real customer quote.&rdquo;</blockquote>
+            <figcaption><strong>Customer name</strong><br><span class="muted">Tawau</span></figcaption>
+          </figure>
+          <figure class="card review">
+            <blockquote data-i18n="rev2">&ldquo;Sample review. Replace with a real customer quote.&rdquo;</blockquote>
+            <figcaption><strong>Customer name</strong><br><span class="muted">Lahad Datu</span></figcaption>
+          </figure>
+          <figure class="card review">
+            <blockquote data-i18n="rev3">&ldquo;Sample review. Replace with a real customer quote.&rdquo;</blockquote>
+            <figcaption><strong>Customer name</strong><br><span class="muted">Semporna</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container narrow">
+        <p class="kicker" data-i18n="faqKicker">FAQ</p>
+        <h2 id="faq-title" class="center" data-i18n="faqTitle">Have Questions? We are Here to Help</h2>
+        <details>
+          <summary data-i18n="faq1q">Do you provide service outside Tawau town?</summary>
+          <p data-i18n="faq1a">Service areas are confirmed when you book. Please call us to check your location.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq2q">How do I book?</summary>
+          <p data-i18n="faq2a">Enter your vehicle registration number and phone number above, then press Check &amp; Book.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq3q">Can I see the price before booking?</summary>
+          <p data-i18n="faq3a">Yes. We confirm the price by phone before any work starts.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="container">
+      <div class="cta">
+        <div>
+          <h2 data-i18n="ctaTitle">Need Help on the Road?</h2>
+          <p data-i18n="ctaText">Our team is ready to assist you in Tawau.</p>
+        </div>
+        <a class="btn btn-white" href="#order" data-i18n="ctaBtn">Get Assistance Now &rarr;</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong class="footer-brand">Tawau Bateri Hub</strong>
+        <p class="small" data-i18n="tagline">A Life of Journey</p>
+      </div>
+      <div>
+        <h3 data-i18n="fServices">Our Services</h3>
+        <ul>
+          <li data-i18n="svc1Title">Battery Replacement</li>
+          <li data-i18n="svc2Title">Jump Start</li>
+          <li data-i18n="svc3Title">Towing Assistance</li>
+          <li data-i18n="svc4Title">Flat Tyre Support</li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="fCompany">Company</h3>
+        <ul>
+          <li data-i18n="navLocations">Locations</li>
+          <li data-i18n="navFaq">FAQ</li>
+          <li data-i18n="fContact">Contact</li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="fContactUs">Contact Us</h3>
+        <ul>
+          <li>+60 XX-XXX XXXX</li>
+          <li>email@example.com</li>
+          <li data-i18n="fCoverage">Tawau, Sabah</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Tawau Bateri Hub. <span data-i18n="footerRights">All rights reserved.</span></p>
+      <p data-i18n="footerTerms">Service area and conditions apply.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
